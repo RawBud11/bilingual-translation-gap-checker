@@ -1,0 +1,56 @@
+Real captured output of the demo (2026-11-28, Windows 11, Python 3.14). Sample data: the help center is the
+bundled demo site of Puentara, a fictional company, served on 127.0.0.1. The port changes on every run.
+
+> python check_gaps.py --demo
+Demo mode: checking the bundled demo help center (Puentara, a fictional company) at http://127.0.0.1:54306/en/. No internet, no keys.
+Checking http://127.0.0.1:54306/en/
+User-Agent: translation-gap-checker/0.1 (+https://github.com/RawBud11/bilingual-translation-gap-checker; run by site owner)
+robots.txt found (200). Delay between requests: 1.0 s.
+Requests: 21 (1 robots.txt + 20 pages). Page cap: 100.
+English articles checked: 8
+  ok: 3 | missing_es: 2 | es_outdated: 1 | untranslated_es: 1 | date_unknown: 1
+High priority (urgent topics):
+  - es_outdated     I can't log in to my account
+    http://127.0.0.1:54306/en/articles/cant-log-in/  (Spanish version is 148 days older than the English one)
+  - missing_es      My transfer is pending or failed
+    http://127.0.0.1:54306/en/articles/transfer-pending/  (Linked Spanish page returns 404)
+  - missing_es      Disputing a charge
+    http://127.0.0.1:54306/en/articles/dispute-charge/  (No Spanish link found and the /es/ URL returns 404)
+Normal priority:
+  - untranslated_es Puentara fees
+    http://127.0.0.1:54306/en/articles/fees/  (Spanish page is marked lang="es" but the text is still in English)
+  - date_unknown    Tax forms (1099-K, W-9, W-8BEN)
+    http://127.0.0.1:54306/en/articles/tax-forms/  (The Spanish page shows no date)
+Link issues: broken_hreflang 1, broken_link 1, redirect 1, robots_skipped 2
+External links found: 1 (counted, never requested).
+Wrote output/translation_gaps.csv and output/link_issues.csv
+Open output/translation_gaps.csv in Excel or import it into Google Sheets.
+Finished in 20.9 s.
+(exit code 0)
+
+> python check_gaps.py --demo --lang es
+Modo demo: se revisa el centro de ayuda de demostración incluido (Puentara, empresa ficticia) en http://127.0.0.1:57669/en/. Sin internet ni claves.
+Revisando http://127.0.0.1:57669/en/
+User-Agent: translation-gap-checker/0.1 (+https://github.com/RawBud11/bilingual-translation-gap-checker; run by site owner)
+Se encontró robots.txt (200). Pausa entre solicitudes: 1.0 s.
+Solicitudes: 21 (1 de robots.txt + 20 de páginas). Límite de páginas: 100.
+Artículos en inglés revisados: 8
+  ok: 3 | missing_es: 2 | es_outdated: 1 | untranslated_es: 1 | date_unknown: 1
+Prioridad alta (temas urgentes):
+  - es_outdated     I can't log in to my account
+    http://127.0.0.1:57669/en/articles/cant-log-in/  (La versión en español está 148 días atrasada respecto a la versión en inglés)
+  - missing_es      My transfer is pending or failed
+    http://127.0.0.1:57669/en/articles/transfer-pending/  (La página en español enlazada responde 404)
+  - missing_es      Disputing a charge
+    http://127.0.0.1:57669/en/articles/dispute-charge/  (No hay enlace en español y la URL con /es/ responde 404)
+Prioridad normal:
+  - untranslated_es Puentara fees
+    http://127.0.0.1:57669/en/articles/fees/  (La página en español está marcada lang="es", pero el texto sigue en inglés)
+  - date_unknown    Tax forms (1099-K, W-9, W-8BEN)
+    http://127.0.0.1:57669/en/articles/tax-forms/  (La página en español no muestra fecha)
+Problemas de enlaces: broken_hreflang 1, broken_link 1, redirect 1, robots_skipped 2
+Enlaces externos encontrados: 1 (contados, nunca solicitados).
+Se guardaron output/translation_gaps.csv y output/link_issues.csv
+Revisa output/translation_gaps.csv en Excel o impórtalo en Google Sheets.
+Terminó en 20.9 s.
+(exit code 0)

@@ -1,0 +1,14 @@
+kind,url,source,status,priority
+article,/en/articles/lost-stolen-card/,,ok,high
+article,/en/articles/cant-log-in/,,es_outdated,high
+article,/en/articles/identity-verification/,,ok,high
+article,/en/articles/transfer-pending/,,missing_es,high
+article,/en/articles/dispute-charge/,,missing_es,high
+article,/en/articles/fees/,,untranslated_es,normal
+article,/en/articles/tax-forms/,,date_unknown,normal
+article,/en/articles/app-not-loading/,,ok,normal
+link,/en/articles/old-fees/,/en/articles/app-not-loading/,redirect,
+link,/en/articles/fees-2024/,/en/articles/app-not-loading/,broken_link,
+link,/es/articles/transferencia-pendiente/,/en/articles/transfer-pending/,broken_hreflang,
+link,/en/internal/agent-notes/,/en/,robots_skipped,
+link,/en/internal/agent-notes/,/es/,robots_skipped,

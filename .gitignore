@@ -1,0 +1,24 @@
+# Secrets (this project needs none, but never commit them)
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.pytest_tmp/
+
+# Generated output
+output/
+
+# Owner-only files (owner convention)
+NOTES.md
+UPWORK.md
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
