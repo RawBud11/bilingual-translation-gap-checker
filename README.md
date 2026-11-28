@@ -33,7 +33,7 @@ You need **Python 3.11 or newer**. It was tested on Python 3.14.8 and 3.13.1 on 
 ### 1. Get the code
 
 ```
-git clone <repo-url>
+git clone https://github.com/RawBud11/bilingual-translation-gap-checker.git
 cd bilingual-translation-gap-checker
 ```
 
